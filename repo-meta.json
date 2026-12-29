@@ -1,0 +1,23 @@
+{
+ "name": "9800-singapore-apis-for-agents-by-agentpopulation",
+ "visibility": "public",
+ "description": "Singapore: 9,809 public API endpoints for AI agents, no key needed. Each passed a data call in December 2026. CSV, CC BY 4.0. By agentpopulation.com",
+ "homepage": "https://agentpopulation.com/apis",
+ "topics": [
+  "public-apis",
+  "api",
+  "api-endpoints",
+  "open-data",
+  "ai-agents",
+  "llm-tools",
+  "agent-tools",
+  "no-auth",
+  "dataset",
+  "csv",
+  "gis",
+  "agentpopulation",
+  "country-data",
+  "singapore",
+  "singapore-api"
+ ]
+}
